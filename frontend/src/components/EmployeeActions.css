@@ -1,0 +1,112 @@
+.dashboard-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.dashboard-action {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 72px;
+  padding: 12px 15px;
+  border: 1px solid #e3eaf1;
+  border-radius: 10px;
+  background: #fff;
+  color: #233a53;
+  text-align: left;
+  box-shadow: 0 4px 18px rgba(27, 55, 85, 0.035);
+}
+
+.dashboard-action:hover {
+  border-color: #aac3dc;
+  background: #fbfdff;
+}
+
+.dashboard-action > span:last-child {
+  display: grid;
+  gap: 4px;
+}
+
+.dashboard-action strong {
+  color: #1767c2;
+  font-size: 12px;
+}
+
+.dashboard-action > span:last-child > span {
+  color: #8290a0;
+  font-size: 11px;
+  line-height: 1.4;
+}
+
+.dashboard-action__icon {
+  display: grid;
+  width: 32px;
+  height: 32px;
+  flex: 0 0 32px;
+  place-items: center;
+  border-radius: 9px;
+  background: #eaf3fc;
+  color: #1767c2;
+  font-size: 21px;
+}
+
+.dashboard-action__icon--upload {
+  font-size: 18px;
+}
+
+.employee-action-dialog {
+  width: min(560px, 100%);
+}
+
+.employee-action-dialog .excel-upload {
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #1f2937;
+  font-family: inherit;
+}
+
+.employee-action-form__fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.employee-action-form__fields .field input {
+  width: 100%;
+}
+
+.employee-action-form__actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 18px;
+}
+
+.employee-action-message {
+  margin: 14px 0 0;
+  font-size: 12px;
+}
+
+.employee-action-message--error {
+  color: #a63e47;
+}
+
+.employee-action-message--success {
+  color: #267c5c;
+}
+
+@media (max-width: 760px) {
+  .employee-action-form__fields {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 440px) {
+  .dashboard-actions {
+    grid-template-columns: 1fr;
+  }
+}

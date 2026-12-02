@@ -1,0 +1,24 @@
+# Environment credentials and local overrides
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Local application data: databases, workbooks, and test-run artifacts
+backend/data/*
+!backend/data/.gitkeep
+*.db
+*.db-shm
+*.db-wal
+
+# Python environments, bytecode, and test caches
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+
+# Frontend dependencies and generated output
+node_modules/
+dist/

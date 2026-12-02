@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+fastapi
+uvicorn
+pandas
+openpyxl
+python-dotenv
+apscheduler
+python-multipart
+httpx2
+requests
+SQLAlchemy>=2.0,<3.0
